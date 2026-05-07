@@ -40,7 +40,10 @@ export const ProductCard = forwardRef<HTMLDivElement, ProductCardProps>(
             {status}
           </div>
         )}
-        <div className="font-[var(--font-italic)] text-[var(--text-h2)] leading-[1.15] mb-2">
+        <div
+          className="text-[var(--text-h2)] leading-[1.15] mb-2"
+          style={{ fontFamily: 'var(--font-serif)' }}
+        >
           {title}
         </div>
         <div className="text-[var(--text-body)] leading-[1.55] opacity-80">

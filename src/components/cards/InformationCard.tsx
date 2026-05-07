@@ -25,7 +25,10 @@ export const InformationCard = forwardRef<HTMLDivElement, InformationCardProps>(
   ({ className, variant, eyebrow, title, body, footer, children, ...props }, ref) => (
     <article ref={ref} className={cn(cardStyles({ variant }), className)} {...props}>
       {eyebrow && <div className="mb-3">{eyebrow}</div>}
-      <div className="font-[var(--font-italic)] text-[var(--text-h3)] leading-[1.25] mb-3">
+      <div
+        className="text-[var(--text-h3)] leading-[1.25] mb-3"
+        style={{ fontFamily: 'var(--font-serif)' }}
+      >
         {title}
       </div>
       {body && <div className="text-[var(--text-body)] leading-[1.55]">{body}</div>}

@@ -31,7 +31,10 @@ export const colors = {
 export const fonts = {
   display: '"Stolzl", system-ui, sans-serif',
   body: '"Inter Tight", system-ui, sans-serif',
-  italic: '"DM Serif Display", "Times New Roman", serif',
+  /** Italic emphasis ONLY (the NZA fingerprint). System font on every OS. */
+  italic: '"Times New Roman", "Georgia", serif',
+  /** H3 card titles ONLY — never italic, never bold. */
+  serif: '"DM Serif Display", "Times New Roman", serif',
   mono: '"JetBrains Mono", ui-monospace, monospace',
 } as const
 

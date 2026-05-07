@@ -64,8 +64,8 @@ When asked to add something, identify which layer it belongs in. If it's project
 ## Standing rules
 
 - **Foundation tokens are sacrosanct.** Never modify `src/foundation/tokens.css` or `tokens.ts` without explicit instruction. The tokens are inherited from Claude Design's locked spec. Additions or refinements need explicit approval.
-- **DM Serif Display only ever uses font-weight 400.** Never bold. If you need more weight, use larger size.
-- **Italic emphasis is the NZA fingerprint.** Inline `<em>` inside `DisplayHeadline`, `H1`, `H2` renders as DM Serif italic 400 in coral, sized 1.10–1.15em. Never substitute another font for the italic word; never apply DM Serif to small italic emphasis (Body, Small) — that overpowers.
+- **DM Serif Display only ever uses font-weight 400, regular (never italic).** Never bold. If you need more weight, use larger size. DM Serif is reserved for H3 card titles only.
+- **Italic emphasis is the NZA fingerprint.** Inline `<em>` inside `DisplayHeadline`, `H1`, `H2` renders as **Times New Roman italic 400** in coral at 1.10em. NEVER DM Serif Display for italic emphasis — if a brief says "DM Serif Italic" treat it as outdated. The styling lives in `globals.css` under `.nza-italic-emphasis em` with high enough specificity to win over the parent's Stolzl font-family. Don't try to express the rule via Tailwind arbitrary `font-[var(...)]` — it gets misparsed as the `font` shorthand and dropped. Never apply Times New Roman or DM Serif to small italic emphasis (Body, Small) — both overpower at body sizes; small `<em>` is plain italic.
 - **Coral is for moments, never surfaces.** Italic emphasis, rule lines, accent dots, primary-button fill (one CTA per screen). Never a card or section background, never a gradient.
 - **No emoji** in any user-facing copy or comments visible to a user.
 - **No first-person "we"** in sample copy.

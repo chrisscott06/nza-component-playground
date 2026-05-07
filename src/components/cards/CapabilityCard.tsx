@@ -60,7 +60,10 @@ export const CapabilityCard = forwardRef<HTMLButtonElement, CapabilityCardProps>
             <div className="font-mono text-[11px] tracking-[0.18em] uppercase text-coral mb-2">
               {index}
             </div>
-            <div className="font-[var(--font-italic)] text-[var(--text-h3)] leading-[1.2]">
+            <div
+              className="text-[var(--text-h3)] leading-[1.2]"
+              style={{ fontFamily: 'var(--font-serif)' }}
+            >
               {title}
             </div>
           </div>

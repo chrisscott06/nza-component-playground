@@ -1,5 +1,7 @@
-/* Inter Tight, DM Serif Display, JetBrains Mono pulled from Google Fonts. */
-@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=DM+Serif+Display:ital,wght@0,400;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+/* Inter Tight (body), DM Serif Display 400 regular (H3 only — never italic,
+   never bold), JetBrains Mono (mono). Italic emphasis uses Times New Roman
+   which is a system font on every OS — no import. */
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500&display=swap');
 
 /* Stolzl — display / headlines / nav / eyebrows.
    Licensed asset; do not modify, do not redistribute outside NZA projects. */

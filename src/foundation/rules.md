@@ -6,9 +6,9 @@ Locked rules that govern how foundation tokens compose into UI. Read this before
 
 | Tier | Component | Font | Weight | Italic emphasis |
 |------|-----------|------|--------|-----------------|
-| Display (page-level hero) | `DisplayHeadline` | Stolzl | 300 (Light) | DM Serif Display 400, coral, 1.15em |
-| H1 (major section) | `H1` | Stolzl | 300 (Light) | DM Serif Display 400, coral, 1.15em |
-| H2 (section subhead) | `H2` | Stolzl | 300 (Light) | DM Serif Display 400, coral, 1.15em |
+| Display (page-level hero) | `DisplayHeadline` | Stolzl | 300 (Light) | **Times New Roman** italic 400, coral, 1.10em |
+| H1 (major section) | `H1` | Stolzl | 300 (Light) | **Times New Roman** italic 400, coral, 1.10em |
+| H2 (section subhead) | `H2` | Stolzl | 300 (Light) | **Times New Roman** italic 400, coral, 1.10em |
 | H3 (card title) | `H3` | DM Serif Display | 400 | None — regular weight only |
 | H4 (subsection) | `H4` | Stolzl | 500 (Medium) | None |
 | Body | `Body` | Inter Tight | 400 | Inline `<em>` is plain italic |
@@ -16,13 +16,13 @@ Locked rules that govern how foundation tokens compose into UI. Read this before
 | Eyebrow | `Eyebrow` | Stolzl | 500 (Medium), small caps, +0.20em tracking | None |
 | Mono | `Mono` | JetBrains Mono | 400 | None |
 
-Both Stolzl and DM Serif Display have roles. Neither is "the default."
+Stolzl, DM Serif Display, and Times New Roman all have distinct roles. Italic emphasis is **Times New Roman** — not DM Serif. DM Serif is reserved for H3 card titles only.
 
 ## Critical typography rules
 
-1. **DM Serif Display only ever uses font-weight: 400.** Never 700, never bold, never semibold. Synthetic bold on DM Serif looks heavy and wrong. If you need more weight, use a larger size, not a heavier weight.
-2. **Italic emphasis on Stolzl headlines uses DM Serif Display Italic 400 in coral, sized 1.10–1.15em.** This is the *italic-on-key-word pattern* — NZA's typographic signature.
-3. **Italic emphasis on small/inline text uses plain `<em>` (system italic).** Don't apply DM Serif to small italic emphasis — it overpowers.
+1. **DM Serif Display only ever uses font-weight: 400, regular (never italic).** Never 700, never bold, never semibold. Synthetic bold on DM Serif looks heavy and wrong. If you need more weight, use a larger size, not a heavier weight.
+2. **Italic emphasis on Stolzl headlines uses Times New Roman Italic 400 in coral at 1.10em.** This is the *italic-on-key-word pattern* — NZA's typographic signature. Apply the rule directly to `<em>` (use the `.nza-italic-emphasis` class on the parent) so it wins specificity over the parent's font-family. Without that, the browser synthesises sans-serif italic from the inherited Stolzl, which is wrong.
+3. **Italic emphasis on small/inline text (Body, Small) uses plain `<em>` (system italic).** Don't apply Times New Roman or DM Serif to small italic emphasis — both overpower at body sizes.
 4. **Body text uses Inter Tight 400.** Light (300) is no longer used for body text. Emphasis uses 500 (Medium) or 600 (Semibold).
 5. **Card title descriptors use Inter Tight Semibold 600**, not DM Serif. The bolded opener inside a body paragraph is Inter Tight 600, not a serif.
 

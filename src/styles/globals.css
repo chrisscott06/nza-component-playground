@@ -30,6 +30,25 @@
   --radius-pill: 999px;
 }
 
+/* =========================================================================
+   The NZA italic-on-key-word signature.
+
+   Applies directly to <em> inside Stolzl headlines so it wins specificity
+   over the parent's font-family. Without this rule, <em> inherits the
+   Stolzl font-family and the browser synthesises sans-serif italic, which
+   is wrong. Times New Roman is a system font on every OS — no import.
+
+   Locked. Do not change to DM Serif Display, Söhne, or any other font.
+   ========================================================================= */
+.nza-italic-emphasis em {
+  font-family: "Times New Roman", "Georgia", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.10em;
+  color: var(--coral);
+  letter-spacing: -0.01em;
+}
+
 /* Playground chrome: dark UI, light brand previews. The shell uses neutral
    slate so brand-coloured previews don't have to fight ambient styling. */
 .playground-shell {

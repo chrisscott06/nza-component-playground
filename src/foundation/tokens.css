@@ -46,7 +46,8 @@
   /* ===== Type — families ===== */
   --font-display: "Stolzl", system-ui, sans-serif;
   --font-body:    "Inter Tight", system-ui, sans-serif;
-  --font-italic:  "DM Serif Display", "Times New Roman", serif;
+  --font-italic:  "Times New Roman", "Georgia", serif;     /* Italic emphasis ONLY (the NZA fingerprint) */
+  --font-serif:   "DM Serif Display", "Times New Roman", serif; /* H3 card titles ONLY — never italic, never bold */
   --font-mono:    "JetBrains Mono", ui-monospace, monospace;
 
   /* ===== Type — scale ===== */

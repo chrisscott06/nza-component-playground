@@ -8,13 +8,11 @@ export type H3Props = HTMLAttributes<HTMLHeadingElement>
  * If you need a heavier card title, use a larger size, not a heavier weight.
  */
 export const H3 = forwardRef<HTMLHeadingElement, H3Props>(
-  ({ className, children, ...props }, ref) => (
+  ({ className, style, children, ...props }, ref) => (
     <h3
       ref={ref}
-      className={cn(
-        'font-[var(--font-italic)] font-normal not-italic text-[var(--text-h3)] leading-[1.25] tracking-[-0.005em]',
-        className,
-      )}
+      className={cn('font-normal not-italic text-[var(--text-h3)] leading-[1.25] tracking-[-0.005em]', className)}
+      style={{ fontFamily: 'var(--font-serif)', ...style }}
       {...props}
     >
       {children}
