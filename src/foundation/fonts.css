@@ -1,0 +1,41 @@
+/* Inter Tight, DM Serif Display, JetBrains Mono pulled from Google Fonts. */
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=DM+Serif+Display:ital,wght@0,400;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* Stolzl — display / headlines / nav / eyebrows.
+   Licensed asset; do not modify, do not redistribute outside NZA projects. */
+@font-face {
+  font-family: "Stolzl";
+  src: url("./fonts/stolzl_thin.otf") format("opentype");
+  font-weight: 100;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Stolzl";
+  src: url("./fonts/stolzl_light.otf") format("opentype");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Stolzl";
+  src: url("./fonts/stolzl_book.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Stolzl";
+  src: url("./fonts/stolzl_regular.otf") format("opentype");
+  font-weight: 450;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Stolzl";
+  src: url("./fonts/stolzl_medium.otf") format("opentype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Stolzl";
+  src: url("./fonts/stolzl_bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}

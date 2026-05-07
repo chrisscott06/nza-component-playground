@@ -1,0 +1,93 @@
+/* =========================================================================
+   NZA Design System — tokens.css (Layer 1)
+
+   Canonical brand tokens. Imported by every NZA project. Do NOT modify
+   without explicit approval — these are the locked decisions that compound
+   across every NZA tool.
+
+   Source of truth: this file. Anything that diverges is wrong.
+   ========================================================================= */
+
+:root {
+  /* ===== Brand anchors — locked ===== */
+  --paper:        #FAF7F0;
+  --cream:        #F5F1E8;
+  --ink:          #1A1D20;
+  --ink-2:        #52565C;
+  --ink-3:        #8D9099;
+  --ink-navy:     #0E1120;
+  --ink-navy-2:   #161A2E;
+
+  --coral:        #F75A55;                    /* Moments only — never surfaces. */
+  --coral-soft:   rgba(247, 90, 85, 0.10);
+  --coral-glow:   rgba(247, 90, 85, 0.18);
+
+  --rule:           rgba(14, 17, 32, 0.10);
+  --rule-soft:      rgba(14, 17, 32, 0.06);
+  --rule-dark:      rgba(245, 241, 232, 0.14);
+  --rule-dark-soft: rgba(245, 241, 232, 0.08);
+
+  /* ===== Three lens accents — taxonomic only ===== */
+  --lens-data:        #2F4C6B;
+  --lens-tools:       #7A5DAE;
+  --lens-strategy:    #3A7D7E;
+  --lens-data-on-navy:     #8AA0C0;
+  --lens-tools-on-navy:    #B79DD9;
+  --lens-strategy-on-navy: #6EAEA9;
+
+  /* ===== Semantic text colours ===== */
+  --fg-on-paper-1: var(--ink);
+  --fg-on-paper-2: var(--ink-2);
+  --fg-on-paper-3: var(--ink-3);
+  --fg-on-navy-1:  #F5F1E8;
+  --fg-on-navy-2:  #C8D3E4;
+  --fg-on-navy-3:  #8AA0C0;
+
+  /* ===== Type — families ===== */
+  --font-display: "Stolzl", system-ui, sans-serif;
+  --font-body:    "Inter Tight", system-ui, sans-serif;
+  --font-italic:  "DM Serif Display", "Times New Roman", serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, monospace;
+
+  /* ===== Type — scale ===== */
+  --text-display: clamp(2.5rem, 3.6vw, 3.5rem);   /* 40 – 56px */
+  --text-h1:      clamp(2rem, 2.6vw, 2.5rem);     /* 32 – 40px */
+  --text-h2:      1.875rem;                       /* 30px */
+  --text-h3:      1.375rem;                       /* 22px (DM Serif) */
+  --text-h4:      1.125rem;                       /* 18px */
+  --text-body:    1rem;                           /* 16px */
+  --text-small:   0.875rem;                       /* 14px */
+  --text-micro:   0.75rem;                        /* 12px (eyebrow) */
+
+  /* ===== Spacing ===== */
+  --space-1:       0.25rem;
+  --space-2:       0.5rem;
+  --space-3:       0.75rem;
+  --space-4:       1rem;
+  --space-gutter:  1.5rem;
+  --space-6:       2rem;
+  --space-section: 4rem;
+  --space-page:    6rem;
+
+  /* ===== Radii ===== */
+  --radius-sm:   4px;
+  --radius-md:   6px;
+  --radius-lg:   8px;
+  --radius-xl:   12px;
+  --radius-pill: 999px;
+
+  /* ===== Shadows ===== */
+  --shadow-sm:        0 1px 2px rgba(10, 14, 23, 0.08);
+  --shadow-md:        0 4px 12px rgba(10, 14, 23, 0.10);
+  --shadow-lg:        0 16px 40px rgba(10, 14, 23, 0.14);
+  --shadow-xl:        0 24px 60px rgba(10, 14, 23, 0.20);
+  --shadow-card-dark: 0 4px 12px rgba(0, 0, 0, 0.35);
+
+  /* ===== Motion ===== */
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:   cubic-bezier(0.45, 0, 0.55, 1);
+  --ease-reveal:   cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur-base: 360ms;
+  --dur-slow: 800ms;
+}

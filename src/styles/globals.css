@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "../foundation/fonts.css";
+@import "../foundation/tokens.css";
+@import "../foundation/reset.css";
+
+/* Map foundation tokens into Tailwind 4's @theme so utility classes
+   (bg-coral, text-ink, font-display, etc.) resolve to var(--name). */
+@theme {
+  --color-paper:        #FAF7F0;
+  --color-cream:        #F5F1E8;
+  --color-ink:          #1A1D20;
+  --color-ink-2:        #52565C;
+  --color-ink-3:        #8D9099;
+  --color-ink-navy:     #0E1120;
+  --color-ink-navy-2:   #161A2E;
+  --color-coral:        #F75A55;
+  --color-coral-soft:   rgba(247, 90, 85, 0.10);
+  --color-coral-glow:   rgba(247, 90, 85, 0.18);
+  --color-rule:         rgba(14, 17, 32, 0.10);
+  --color-rule-dark:    rgba(245, 241, 232, 0.14);
+  --color-lens-data:    #2F4C6B;
+  --color-lens-tools:   #7A5DAE;
+  --color-lens-strategy:#3A7D7E;
+
+  --font-display: "Stolzl", system-ui, sans-serif;
+  --font-body:    "Inter Tight", system-ui, sans-serif;
+  --font-italic:  "DM Serif Display", "Times New Roman", serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-pill: 999px;
+}
+
+/* Playground chrome: dark UI, light brand previews. The shell uses neutral
+   slate so brand-coloured previews don't have to fight ambient styling. */
+.playground-shell {
+  background: #0a0a0c;
+  color: #ECECEC;
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0a0a0c; }
+::-webkit-scrollbar-thumb { background: #25252c; border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: #353540; }
+
+/* Code panels */
+pre { font-family: var(--font-mono); font-size: 12.5px; line-height: 1.55; margin: 0; }
+.leva-embedded { width: 100% !important; }
